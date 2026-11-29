@@ -1,0 +1,39 @@
+.card {
+  background-color: rgba(15, 39, 78, 0.92);
+  border: 2px solid #3b82f6;
+  border-radius: 12px;
+  padding: 14px;
+  max-width: 340px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.imagem {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background-color: #071329;
+  border-radius: 8px;
+  border: 1px solid #a855f7;
+  padding: 6px;
+}
+
+.titulo {
+  color: #93c5fd;
+  font-size: 1.05rem;
+}
+
+.categoria {
+  color: #d8b4fe;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.descricao {
+  color: #e2e8f0;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}

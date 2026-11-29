@@ -1,0 +1,9 @@
+.rodape {
+  background-color: rgba(7, 19, 41, 0.94);
+  border-top: 2px solid #7e22ce;
+  color: #93c5fd;
+  text-align: center;
+  padding: 14px;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}

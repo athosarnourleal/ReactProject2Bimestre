@@ -1,0 +1,29 @@
+.container {
+  max-width: 600px;
+  margin: 44px auto;
+  padding: 28px;
+  background-color: rgba(15, 39, 78, 0.92);
+  border: 2px solid #3b82f6;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.titulo {
+  color: #93c5fd;
+  margin-bottom: 12px;
+}
+
+.texto {
+  color: #cbd5e1;
+  margin-bottom: 22px;
+}
+
+.botao {
+  display: inline-block;
+  background: linear-gradient(90deg, #1d4ed8, #7e22ce);
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: bold;
+}
