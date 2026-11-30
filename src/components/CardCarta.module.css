@@ -1,7 +1,7 @@
 .card {
   background-color: rgba(15, 39, 78, 0.92);
   border: 2px solid #3b82f6;
-  border-radius: 12px;
+  border-radius: 6px;
   padding: 14px;
   max-width: 340px;
   width: 100%;
@@ -27,7 +27,7 @@
 }
 
 .categoria {
-  color: #d8b4fe;
+  color: #b4fee7;
   font-size: 0.8rem;
   font-weight: 600;
 }
